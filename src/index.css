@@ -1,0 +1,152 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: "Karla", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url(assets/top-shape.svg) no-repeat right top,
+              url(assets/bottom-shape.svg) no-repeat left bottom;
+}
+
+
+/* strating screen */
+
+.start-screen{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.start-screen > h1{
+  color: #293264;
+  margin: 0;
+}
+
+.start-screen > p{
+  color: #4D5B9E;
+}
+
+.start-screen > button{
+  background-color: #4D5B9E;
+  color: #F5F7FB;
+  font-family: "Karla", sans-serif;
+  border: none;
+  padding: 1em 4em;
+  border-radius: 15px;
+  margin-top: 1em;
+  cursor: pointer;
+}
+
+
+/* form section */
+
+form{
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+}
+
+div.each-question{
+  border-bottom: 1px solid #D6DBF5;
+  padding: 0em 1em 2em 1em;
+}
+
+h2{
+  font-size: 1rem;
+  color: #293264;
+}
+
+input[type="radio"]{
+  appearance: none;
+}
+
+label{
+  border: 1.2px solid #293264;
+  color: #293264;
+  font-weight: bold;
+  padding: .5em 1em ;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 0.64rem;
+}
+
+input:checked+.normal{
+  background-color: #D6DBF5;
+  border-color: #D6DBF5;
+}
+
+.correct{
+  background-color: #94D7A2;
+  border-color: #94D7A2;
+  color: #293264;
+}
+
+.incorrect{
+  background-color: #F8BCBC;
+  border-color: #F8BCBC;
+  color: #293264;
+}
+
+.disabled-btn{
+  opacity: .5;
+}
+
+form >.form-btn{
+
+  background-color: #4D5B9E;
+  color: #F5F7FB;
+  border: none;
+  padding: .8em 1.6em;
+  border-radius: 10px;
+  font-family: "Karla", sans-serif;
+  align-self: center;
+  margin: 1.5em ;
+  cursor: pointer;
+}
+
+.multipleChoice{
+  display: flex;
+  
+}
+
+.result-and-playagain{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  margin-top: 1.5em;
+}
+
+.result-and-playagain > p{
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #293264;
+}
+
+.result-and-playagain > button{
+  background-color: #4D5B9E;
+  color: #F5F7FB;
+  border: none;
+  padding: .8em 1.6em;
+  border-radius: 10px;
+  font-family: "Karla", sans-serif;
+  align-self: center;
+  cursor: pointer;
+}
+
+@media (max-width:768px){
+   .multipleChoice{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+   }
+
+   .result-and-playagain{
+    display: flex;
+    flex-direction: column;
+    margin: 1em 0;
+   }
+}
